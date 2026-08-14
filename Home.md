@@ -27,19 +27,39 @@ universal-agent-setup/
 
 ## 🚀 Installation & Integration
 
-To bootstrap or integrate the scaffolding into any target repository:
+To bootstrap or integrate the scaffolding into any target codebase:
 
-1. Navigate to your target project folder.
-2. Run the interactive installer locally using its absolute NPM prefix path:
+1. Navigate to your target project directory in your terminal.
+2. Run the interactive installer using the NPM prefix path:
    ```bash
-   npm start --prefix ~/projects/universal-agent-setup
+   npm start --prefix <path-to-universal-agent-setup-repo>
    ```
 
-Alternatively, if you are working directly inside the `universal-agent-setup` repository, you can manage the installer using the package scripts:
+### Path Resolution Examples:
+The installer supports absolute, relative, and shell home-directory (`~`) shortcuts. Choose the command that matches where you cloned the repository:
+
+*   **Standard home-directory shortcut (`~`):**
+    ```bash
+    npm start --prefix ~/projects/universal-agent-setup
+    ```
+*   **Relative path resolution:**
+    ```bash
+    npm start --prefix ../universal-agent-setup
+    ```
+*   **Absolute system path resolution:**
+    ```bash
+    npm start --prefix /var/repos/universal-agent-setup
+    ```
+
+---
+
+## 🛠️ Workspace Script Shortcuts
+
+If you are working directly inside the `universal-agent-setup` repository itself, you can manage the installer using the package scripts:
 
 ```bash
-npm start     # Runs the interactive CLI installer
-npm test      # Runs the E2E and compliance test suite
+npm start     # Runs the interactive CLI installer locally
+npm test      # Runs the comprehensive E2E and compliance test suite
 ```
 
 ### Installation Modes:
