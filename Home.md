@@ -36,20 +36,21 @@ To bootstrap or integrate the scaffolding into any target codebase:
    ```
 
 ### Path Resolution Examples:
+
 The installer supports absolute, relative, and shell home-directory (`~`) shortcuts. Choose the command that matches where you cloned the repository:
 
-*   **Standard home-directory shortcut (`~`):**
-    ```bash
-    npm start --prefix ~/projects/universal-agent-setup
-    ```
-*   **Relative path resolution:**
-    ```bash
-    npm start --prefix ../universal-agent-setup
-    ```
-*   **Absolute system path resolution:**
-    ```bash
-    npm start --prefix /var/repos/universal-agent-setup
-    ```
+- **Standard home-directory shortcut (`~`):**
+  ```bash
+  npm start --prefix ~/projects/universal-agent-setup
+  ```
+- **Relative path resolution:**
+  ```bash
+  npm start --prefix ../universal-agent-setup
+  ```
+- **Absolute system path resolution:**
+  ```bash
+  npm start --prefix /var/repos/universal-agent-setup
+  ```
 
 ---
 
