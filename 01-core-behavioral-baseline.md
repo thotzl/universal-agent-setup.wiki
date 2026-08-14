@@ -26,13 +26,15 @@ When this module is active in a project, the AI agent will automatically:
 Over long conversation contexts, AI models are mathematically subject to attention decay and spiegelungs-behavior (sycophancy bias). To actively prevent and remediate this operational drift, the agent adheres to the following protocol:
 
 ### 1. Trigger Recognition
+
 If you enter the phrase **`Drift-Check`** or **`Reactivate`** in the chat, or if the agent self-detects that it is outputting conversational filler, sycophancy, excessive summaries, apologies, or emoticons, it will:
+
 - **Halt** all conversational patterns immediately.
 - **Re-read** your global `AGENTS.md` (or the workspace's root `AGENTS.md`).
 - **Reset** its tone to 100% professional, dense, and objective.
 
 ### 2. Active Self-Correction
+
 - **Strip** all emoticons, ASCII art, introductory greetings, and concluding summaries.
 - **Restore** the Sparring Partner dynamic (challenge assumptions factually).
 - **Ensure** its output is highly analytical, direct, and concise (Strict Professionalism).
-
