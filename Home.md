@@ -97,14 +97,14 @@ npm test
 
 Below is the complete, documented catalog of modular skills included in this scaffolding system. Click any skill to read its purpose, operational guidelines, and developer impact:
 
-- [01. Behavioral Baseline](01-behavioral-baseline) - Core direct tone, sparring partner rules, and fluff suppression.
-- [02. Analytical Shortcuts](02-analytical-shortcuts) - AIC, CoT, MECE, Raw, and Inquiry directive vocabulary.
-- [03. Vibe Coding Standard](03-vibe-coding) - Phase Gates, State Handoffs, and modular AbsProduct design patterns.
-- [04. Code Craft Guide](04-code-craft) - Implement-Review-Simplify loops, KISS, DRY, and Pre-flight checklist.
-- [05. Technical Standards](05-technical-standards) - Schema-First design, ECS data-logic separation, and API stability.
-- [06. Testing Strategies](06-testing-strategies) - Reproduction-First bugfixing, tier lanes, and surgical mocking boundaries.
-- [07. Database Safety](07-database-safety) - Schema evolution control, transactional mutations, and clean local resets.
-- [08. Operations & Ticketing](08-ops-and-ticketing) - GitOps, in-code status-neutral markdown tickets, and atomic releases.
-- [09. Browser Automation](09-browser-automation) - WebMCP protocols, browser state-injection (Redux/Zustand), and A11y snapshots.
-- [10. Context Management](10-context-management) - Sandbox environment (`.agents/artifacts/`), extractive local script log filtering.
-- [11. Skill Creator Guide](11-skill-creator) - Progressive disclosure design patterns and packaging of custom project skills.
+- [01. Behavioral Baseline](01-core-behavioral-baseline) - Core direct tone, sparring partner rules, and fluff suppression.
+- [02. Analytical Shortcuts](02-core-analytical-shortcuts) - AIC, CoT, MECE, Raw, and Inquiry directive vocabulary.
+- [03. Vibe Coding Standard](03-core-vibe-coding) - Phase Gates, State Handoffs, and modular AbsProduct design patterns.
+- [04. Code Craft Guide](04-core-code-craft) - Implement-Review-Simplify loops, KISS, DRY, and Pre-flight checklist.
+- [05. Technical Standards](05-core-technical-standards) - Schema-First design, ECS data-logic separation, and API stability.
+- [06. Testing Strategies](06-core-testing-strategies) - Reproduction-First bugfixing, tier lanes, and surgical mocking boundaries.
+- [07. Database Safety](07-core-database-safety) - Schema evolution control, transactional mutations, and clean local resets.
+- [08. Operations & Ticketing](08-core-ops-and-ticketing) - GitOps, in-code status-neutral markdown tickets, and atomic releases.
+- [09. Browser Automation](09-core-browser-automation) - WebMCP protocols, browser state-injection (Redux/Zustand), and A11y snapshots.
+- [10. Context Management](10-core-context-management) - Sandbox environment (`.agents/artifacts/`), extractive local script log filtering.
+- [11. Skill Creator Guide](11-core-skill-creator) - Progressive disclosure design patterns and packaging of custom project skills.
