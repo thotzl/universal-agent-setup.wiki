@@ -70,6 +70,26 @@ npm test      # Runs the comprehensive E2E and compliance test suite
 
 ---
 
+## 🛠️ Troubleshooting & Manual Redirection
+
+If the installer encounters file-permission or write restrictions, it will gracefully warn you in the console. If any of the agent-typical files (`.cursorrules`, `.windsurfrules`, `.clinerules`, `.copilotrules`) cannot be written automatically, simply **manually paste** the following redirection block at the top/bottom of your respective editor rule file:
+
+```markdown
+# ==============================================================================
+#                 Universal AI Agent & Copilot Redirection
+# ==============================================================================
+# This workspace utilizes a unified cognitive rule-structure. To prevent context 
+# drift, hallucinations, or anti-hallucination rule violations, ALL AI agents 
+# (Cursor, Copilot, Windsurf, Gemini, Cline, Roo Code, etc.) working inside this
+# codebase MUST read, internalize, and strictly prioritize:
+# 
+# 1. The master root mandates in: AGENTS.md
+# 2. The compiled, flattened specialized skills in: .agents/skills/
+# ==============================================================================
+```
+
+---
+
 ## 🛠️ Compilation & Compilation Engine
 
 To ensure dry maintenance, common concepts (like KISS/DRY or pre-flight check-lists) are stored as atomic markdown snippets inside `template/shared/`.
