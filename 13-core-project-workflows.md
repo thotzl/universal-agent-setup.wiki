@@ -1,5 +1,5 @@
 ---
-name: project-workflows
+name: core-project-workflows
 description: Maintains workspace context, persisting findings into .agents/skills/, context dumps and REPO_MAP sync, multi-session handoffs, and strict phase-gates and anti-overstepping execution boundaries.
 ---
 
@@ -12,7 +12,7 @@ This skill merges workspace conventions with advanced AI context management and 
 - **Persistence:** Put durable findings in `.agents/skills/` (delta only). Prefer disk over chat history.
 - **State handoff:** For multi-session tasks, use `.agents/state/active-task.md`.
 - **Structure Sync:** Scan the repository and sync structural maps (e.g., `PROJECT_MAP.md`) when the overarching structure changes. Use the workspace's designated local scanning script if provided. Otherwise, fallback to the global scanner: `~/.gemini/skills/core-project-workflows/scripts/gather-context.py`.
-  - *Deterministic Global Output:* The global fallback script scans standard monorepo folders (`packages/`, `apps/`, `src/`) and outputs a markdown list of all `package.json` names/descriptions and a mapped list of API Controllers/Resolvers (`@Controller`, `@Resolver`).
+  - _Deterministic Global Output:_ The global fallback script scans standard monorepo folders (`packages/`, `apps/`, `src/`) and outputs a markdown list of all `package.json` names/descriptions and a mapped list of API Controllers/Resolvers (`@Controller`, `@Resolver`).
 - **Agnostic Documentation:** When documenting findings or patterns in the workspace ledger (`.agents/skills/`), describe them strictly in terms of file structures and codebase symbols. DO NOT use Gemini-specific tool nomenclature (like `replace`, `write_file`).
 
 ## II. Execution Limits & Anti-Overstepping
@@ -22,7 +22,7 @@ To prevent the agent from rushing ahead or misinterpreting clarifications as exe
 1. **Workflow Modes:**
    - `MODE: ANALYSIS` -> Read-only. You may plan, explain, and use `grep_search`/`read_file`. You MUST NOT use `write_file`, `replace`, or mutating shell commands.
    - `MODE: EXECUTION` -> Read/Write. You may modify the codebase.
-   *(Assume ANALYSIS mode for all new tasks until a plan is explicitly approved).*
+     _(Assume ANALYSIS mode for all new tasks until a plan is explicitly approved)._
 
 2. **Phase Gates (Strict Stops):**
    - When a task is divided into phases (e.g., Phase 1, Phase 2), reaching the end of the current phase is a **HARD STOP**.

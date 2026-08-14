@@ -1,5 +1,5 @@
 ---
-name: redux-investigator
+name: core-redux-investigator
 description: Investigate and manipulate live Redux state in the browser using JavaScript evaluation. Use when instructed to analyze Redux state or dispatch actions like the Redux DevTools extension.
 ---
 
@@ -42,6 +42,7 @@ To dispatch an action to the store, use `dispatch_action.js`.
 You can monkey-patch the store's `dispatch` function to record all actions triggered by the user interacting with the UI. This is useful for observing what happens when a user clicks a button.
 
 **Workflow:**
+
 1. **Start Recording:** Read and execute `scripts/start_recording.js`. This will wrap the `dispatch` function and start saving actions to an internal array.
 2. **Wait for User:** Tell the user "Recording started. Please interact with the app, then tell me to read the recording."
 3. **Read Recording:** Read and execute `scripts/get_recording.js` to fetch all actions dispatched since the recording started. (By default, this clears the history array).
