@@ -76,15 +76,25 @@ If the installer encounters file-permission or write restrictions, it will grace
 
 ```markdown
 # ==============================================================================
-#                 Universal AI Agent & Copilot Redirection
+
+# Universal AI Agent & Copilot Redirection
+
 # ==============================================================================
-# This workspace utilizes a unified cognitive rule-structure. To prevent context 
-# drift, hallucinations, or anti-hallucination rule violations, ALL AI agents 
+
+# This workspace utilizes a unified cognitive rule-structure. To prevent context
+
+# drift, hallucinations, or anti-hallucination rule violations, ALL AI agents
+
 # (Cursor, Copilot, Windsurf, Gemini, Cline, Roo Code, etc.) working inside this
+
 # codebase MUST read, internalize, and strictly prioritize:
-# 
+
+#
+
 # 1. The master root mandates in: AGENTS.md
+
 # 2. The compiled, flattened specialized skills in: .agents/skills/
+
 # ==============================================================================
 ```
 
