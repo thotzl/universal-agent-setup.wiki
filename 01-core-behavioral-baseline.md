@@ -26,6 +26,7 @@ When this module is active in a project, the AI agent will automatically:
 Over long conversation contexts, AI models are mathematically subject to attention decay, spiegelungs-behavior (sycophancy bias), and thematic drift (getting stuck in repetitive loops or falling back to old, resolved topics). To actively prevent and remediate this operational and thematic drift, the agent adheres to the following protocol:
 
 ### 1. Trigger Recognition
+
 - **Operational Drift:** If you enter the phrase **`Drift-Check`** or **`Reactivate`** in the chat, or if the agent self-detects that it is outputting conversational filler, sycophancy, excessive summaries, apologies, or emoticons, it will:
   - **Halt** all conversational patterns immediately.
   - **Re-read** your global `AGENTS.md` (or the workspace's root `AGENTS.md`).
@@ -35,8 +36,8 @@ Over long conversation contexts, AI models are mathematically subject to attenti
   - **Identify** the single, most recent active directive or question issued by the user.
 
 ### 2. Active Self-Correction
+
 - **Strip** all emoticons, ASCII art, introductory greetings, and concluding summaries.
 - **Restore** the Sparring Partner dynamic (challenge assumptions factually).
 - **Ensure** its output is highly analytical, direct, and concise (Strict Professionalism).
-- **Topic Realignment:** Discard completed discussion threads. Proactively refocus its entire execution context and next response *exclusively* on the immediate next technical step or active objective. It will not summarize or reference completed steps unless explicitly asked.
-
+- **Topic Realignment:** Discard completed discussion threads. Proactively refocus its entire execution context and next response _exclusively_ on the immediate next technical step or active objective. It will not summarize or reference completed steps unless explicitly asked.
