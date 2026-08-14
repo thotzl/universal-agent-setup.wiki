@@ -108,3 +108,5 @@ Below is the complete, documented catalog of modular skills included in this sca
 - [09. Browser Automation](09-core-browser-automation) - WebMCP protocols, browser state-injection (Redux/Zustand), and A11y snapshots.
 - [10. Context Management](10-core-context-management) - Sandbox environment (`.agents/artifacts/`), extractive local script log filtering.
 - [11. Skill Creator Guide](11-core-skill-creator) - Progressive disclosure design patterns and packaging of custom project skills.
+- [12. Redux Investigator](12-core-redux-investigator) - Live Redux state analysis, JS evaluations, and action dispatching.
+- [13. Project & AI Workflows](13-core-project-workflows) - Context persistence, REPO_MAP sync, and Phase-gates limits.

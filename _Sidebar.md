@@ -15,3 +15,5 @@
 - [09. Browser Automation](09-core-browser-automation)
 - [10. Context Management](10-core-context-management)
 - [11. Skill Creator Guide](11-core-skill-creator)
+- [12. Redux Investigator](12-core-redux-investigator)
+- [13. Project & AI Workflows](13-core-project-workflows)
