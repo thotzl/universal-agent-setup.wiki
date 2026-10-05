@@ -1,26 +1,28 @@
-# 03 - Vibe Coding
+# 03 - Vibe Coding (Rapid Spike Mode)
 
 ## Developer Overview
 
-The **Vibe Coding** module defines the operational workflow of high-velocity, high-discipline peer programming. It ensures that velocity never comes at the cost of architectural integrity, introducing "Phase Gates" and clear boundaries to control the agent's work.
+The **Vibe Coding** module provides a deliberate, high-velocity operational mode tailored for hackathons, proofs-of-concept (PoCs), visual drafts, and throwaway spikes. It gives the agent explicit permission to bypass heavy architectural ceremonies, test suites, and strict formal gates in favor of immediate runtime iteration.
+
+> **Note:** For durable, production-grade architecture, use **[14. Agentic Engineering](14-core-agentic-engineering)** instead.
 
 ### Why This Skill Exists
 
-Without a clear execution workflow, agents often run ahead blindly ("YOLO mode")—writing incomplete code, ignoring errors, or misinterpreting simple clarifications as "Go" commands to modify files.
+When building quick prototypes or testing new ideas, standard engineering constraints (rigorous TDD, modular plugin hierarchies, comprehensive schema abstractions) slow down experimentation. This skill relaxes those guardrails while keeping prototype code clearly tagged and isolated.
 
 ---
 
 ## Practical Impact
 
-When this module is active in a project, the agent will adhere to:
+When this module is active in a project, the agent will:
 
-1. **Strict Workflow Phases (Phase Gates):**
-   Complex assignments are divided into distinct phases. Reaching the end of a phase is a **hard stop**. The agent will halt and output:
-   `Phase X complete. Waiting for explicit 'GO PHASE Y'.`
-   It will never proceed to the next phase without your direct instruction.
-2. **Definition of Done (DoD):**
-   Before starting any implementation, the agent must declare the completion criteria. This keeps the work focused and prevents scope creep.
-3. **Session State Handoffs:**
-   If you close your session, the agent will write its current understanding, decisions, active bugs, and next steps to a local `active-task.md` scratchpad. This allows any future agent session to resume immediately without needing to re-read the entire history.
-4. **Modularity Constraints (AbsProduct):**
-   The agent is instructed to prioritize modularity, extending core features via isolated plugins or wrappers rather than hacking core classes.
+1. **Bias for Immediate Runtime Output:**
+   Deliver working, visually interactive results in minimum turns rather than proposing multi-phase roadmaps or debating architectural alternatives.
+2. **Defer Tests:**
+   Skip unit, integration, or regression test suites during the spike unless explicitly requested.
+3. **Pragmatic Typing & Inline Logic:**
+   Colocate logic directly where needed rather than engineering multi-tier abstractions or premature plugins.
+4. **Quarantine Tagging:**
+   Mark experimental files with `// SPIKE / PROTOTYPE - NOT ARCHITECTURAL STANDARD` to prevent prototype code from being mistaken for production standards.
+5. **Fail-Fast Pivoting:**
+   Abandon stuck approaches within 2 turns and switch to simpler alternatives rather than over-engineering fixes.

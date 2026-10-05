@@ -6,7 +6,7 @@
 
 - [01. Behavioral Baseline](01-core-behavioral-baseline)
 - [02. Analytical Shortcuts](02-core-analytical-shortcuts)
-- [03. Vibe Coding Standard](03-core-vibe-coding)
+- [03. Vibe Coding (Rapid Spike)](03-core-vibe-coding)
 - [04. Code Craft Guide](04-core-code-craft)
 - [05. Technical Standards](05-core-technical-standards)
 - [06. Testing Strategies](06-core-testing-strategies)
@@ -17,3 +17,4 @@
 - [11. Skill Creator Guide](11-core-skill-creator)
 - [12. Redux Investigator](12-core-redux-investigator)
 - [13. Project & AI Workflows](13-core-project-workflows)
+- [14. Agentic Engineering](14-core-agentic-engineering)

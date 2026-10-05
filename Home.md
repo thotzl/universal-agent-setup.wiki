@@ -146,7 +146,7 @@ Below is the complete, documented catalog of modular skills included in this sca
 
 - [01. Behavioral Baseline](01-core-behavioral-baseline) - Core direct tone, sparring partner rules, and fluff suppression.
 - [02. Analytical Shortcuts](02-core-analytical-shortcuts) - AIC, CoT, MECE, Raw, and Inquiry directive vocabulary.
-- [03. Vibe Coding Standard](03-core-vibe-coding) - Phase Gates, State Handoffs, and modular AbsProduct design patterns.
+- [03. Vibe Coding (Rapid Spike)](03-core-vibe-coding) - Rapid prototyping, UI spikes, and hit-run-iterate throwaway code.
 - [04. Code Craft Guide](04-core-code-craft) - Implement-Review-Simplify loops, KISS, DRY, and Pre-flight checklist.
 - [05. Technical Standards](05-core-technical-standards) - Schema-First design, ECS data-logic separation, and API stability.
 - [06. Testing Strategies](06-core-testing-strategies) - Reproduction-First bugfixing, tier lanes, and surgical mocking boundaries.
@@ -157,3 +157,4 @@ Below is the complete, documented catalog of modular skills included in this sca
 - [11. Skill Creator Guide](11-core-skill-creator) - Progressive disclosure design patterns and packaging of custom project skills.
 - [12. Redux Investigator](12-core-redux-investigator) - Live Redux state analysis, JS evaluations, and action dispatching.
 - [13. Project & AI Workflows](13-core-project-workflows) - Context persistence, REPO_MAP sync, and Phase-gates limits.
+- [14. Agentic Engineering](14-core-agentic-engineering) - Master orchestrator: Dual-loop governance, spec-driven verification, and circuit breakers.

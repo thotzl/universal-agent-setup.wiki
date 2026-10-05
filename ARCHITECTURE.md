@@ -20,7 +20,7 @@ This repository leverages the `.aiignore` file to enforce this division.
 
 ## 2. Compilation Engine (Includes resolution)
 
-To avoid maintaining duplicate blocks of core software engineering rules (e.g., the KISS/DRY philosophy is shared between `03-vibe-coding.md` and `04-code-craft.md`), the repository uses a custom compile-on-install workflow.
+To avoid maintaining duplicate blocks of core software engineering rules (e.g., the KISS/DRY philosophy is shared between `04-code-craft.md` and `14-core-agentic-engineering.md`), the repository uses a custom compile-on-install workflow.
 
 ### The Template System:
 
