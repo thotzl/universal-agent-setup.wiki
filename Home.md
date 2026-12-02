@@ -158,3 +158,4 @@ Below is the complete, documented catalog of modular skills included in this sca
 - [12. Redux Investigator](12-core-redux-investigator) - Live Redux state analysis, JS evaluations, and action dispatching.
 - [13. Project & AI Workflows](13-core-project-workflows) - Context persistence, REPO_MAP sync, and Phase-gates limits.
 - [14. Agentic Engineering](14-core-agentic-engineering) - Master orchestrator: Dual-loop governance, spec-driven verification, and circuit breakers.
+- [15. Wiki Builder](15-core-wiki-builder) - Linked Markdown wiki: structure and article rules, compile/recompile/audit from local sources, manual content preserved.

@@ -18,3 +18,4 @@
 - [12. Redux Investigator](12-core-redux-investigator)
 - [13. Project & AI Workflows](13-core-project-workflows)
 - [14. Agentic Engineering](14-core-agentic-engineering)
+- [15. Wiki Builder](15-core-wiki-builder)
