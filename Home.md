@@ -159,3 +159,5 @@ Below is the complete, documented catalog of modular skills included in this sca
 - [13. Project & AI Workflows](13-core-project-workflows) - Context persistence, REPO_MAP sync, and Phase-gates limits.
 - [14. Agentic Engineering](14-core-agentic-engineering) - Master orchestrator: Dual-loop governance, spec-driven verification, and circuit breakers.
 - [15. Wiki Builder](15-core-wiki-builder) - Linked Markdown wiki: structure and article rules, compile/recompile/audit from local sources, manual content preserved.
+- [16. Increment Workflow](16-core-increment-workflow) - Fixed per-increment sequence from plan to report; tests, docs, ADR, ticket, changelog, commit and version as one bundle.
+- [17. Multi-Agent Collaboration](17-core-multi-agent-collaboration) - Several agent sessions on one repo: roles, branch per session, merging, compact messages, bundled checks, token efficiency.

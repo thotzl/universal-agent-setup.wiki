@@ -19,3 +19,5 @@
 - [13. Project & AI Workflows](13-core-project-workflows)
 - [14. Agentic Engineering](14-core-agentic-engineering)
 - [15. Wiki Builder](15-core-wiki-builder)
+- [16. Increment Workflow](16-core-increment-workflow)
+- [17. Multi-Agent Collaboration](17-core-multi-agent-collaboration)
